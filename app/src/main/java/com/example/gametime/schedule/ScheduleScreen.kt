@@ -1,6 +1,8 @@
 package com.example.gametime.schedule
 
+import android.R.attr.onClick
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -23,6 +25,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import com.example.gametime.R
+import com.example.gametime.navigation.Routes
 import com.example.gametime.ui.theme.other_components.AppTextField
 import com.example.uikit.theme.PinkEnd
 import org.jetbrains.annotations.Async
@@ -39,7 +42,7 @@ fun ScheduleScreen(
         Image(
             painter = painterResource(R.drawable.back_icon),
             contentDescription = null,
-            modifier = Modifier.align(Alignment.Start)
+            modifier = Modifier.align(Alignment.Start).clickable(onClick = {navController.navigate(Routes.LandingScreen.route)})
         )
 
         Spacer(modifier = Modifier.height(35.dp))
