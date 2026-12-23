@@ -14,4 +14,8 @@ sealed class Routes(
 
     object LandingScreen : Routes("LandingScreen")
 
+    object ScheduleScreen : Routes("ScheduleScreen")
+
+    object SideMenu : Routes("SideMenu")
+
 }
