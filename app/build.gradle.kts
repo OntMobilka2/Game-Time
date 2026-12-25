@@ -55,6 +55,7 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
     implementation("androidx.navigation:navigation-compose:2.10.2")
     implementation("com.github.OntMobilka2:UIKit:v1.0.1")
-
+    implementation("io.insert-koin:koin-android:4.0.0")
+    implementation("io.insert-koin:koin-androidx-compose:4.0.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0")
 }
